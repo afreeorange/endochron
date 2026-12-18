@@ -201,6 +201,7 @@ export const Record = () => {
                       >
                         Got it
                       </button>
+                      <small className="block">This is a Demo: No audio is actually captured.</small>
                     </p>
                   )}
                 </div>

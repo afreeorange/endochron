@@ -37,6 +37,9 @@ const App = () => (
             <PiUserGearDuotone className="mr-2" /> Create a profile
           </button>
         </NavLink>
+        <div className="opacity-50 px-2 py-1 text-xs">
+          This is a Demo: Click either button.
+        </div>
       </div>
 
       <footer>

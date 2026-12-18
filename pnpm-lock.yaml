@@ -75,9 +75,6 @@ importers:
       globals:
         specifier: ^17.4.0
         version: 17.4.0
-      themes@latest:
-        specifier: link:daisyui/themes@latest
-        version: link:daisyui/themes@latest
       typescript:
         specifier: ~6.0.2
         version: 6.0.2
